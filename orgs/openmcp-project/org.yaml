@@ -29,6 +29,7 @@ orgs:
       - gergely-szabo-sap
       - GenosseOtt
       - Hubert-Szczepanski-SAP
+      - ikhandamirov
       - In-Ko
       - Kukkerem
       - lucasgoral
@@ -43,6 +44,18 @@ orgs:
       - sdischer-sap
       - sk31337
       - Skarlso
+      - Peter-Sternberger
+      - s4heid
+      - DimitarKapashikov
+      - i-amelia
+      - erolclk1
+      - lsangelov
+      - IKoitchev
+      - Stanislava101
+      - stmaben
+      - hs-martinbg
+      - jokercho
+      - denib13
     teams:
       contributors:
         description: OpenControlPlane contributors
@@ -64,6 +77,7 @@ orgs:
           - gergely-szabo-sap
           - GenosseOtt
           - Hubert-Szczepanski-SAP
+          - ikhandamirov
           - In-Ko
           - Kukkerem
           - lucasgoral
@@ -77,6 +91,18 @@ orgs:
           - sdischer-sap
           - sk31337
           - Skarlso
+          - Peter-Sternberger
+          - s4heid
+          - DimitarKapashikov
+          - i-amelia
+          - erolclk1
+          - lsangelov
+          - IKoitchev
+          - Stanislava101
+          - stmaben
+          - hs-martinbg
+          - jokercho
+          - denib13
       # Roles and Responsibilities:
       # https://github.com/openmcp-project/community/blob/main/sig-core/README.md
       sig-core-approvers:
